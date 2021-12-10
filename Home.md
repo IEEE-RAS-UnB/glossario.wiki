@@ -1,1 +1,1 @@
-Bem-vindo a wiki do glossário. editando AQUI PARA MOSTRAR
+Bem-vindo a wiki do glossário.
