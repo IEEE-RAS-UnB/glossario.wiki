@@ -1,4 +1,3 @@
-# **IEEE**
 ## O que é
 **IEEE**, uma organização dedicada no avanço da inovação e na excelência tecnológica em benefício da humanidade, é a maior sociedade técnica profissional do mundo. Ela é projetada para servir a profissionais envolvidos em todos as áreas da elétrica, eletrônica,computação e áreas relacionadas a ciência e tecnologia que fundamentam a civilização moderna.
 ## Origem
