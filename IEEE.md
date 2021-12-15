@@ -6,4 +6,5 @@ A origem do IEEE nos remonta a 1884 quando a eletricidade veio a se tornar a mai
 ***
 ## Significado do I-E-E-E
 IEEE, pronuncia-se "I-três-E", que é a sigla para o Instituto de Engenheiros Eletricistas e Eletrônicos. A organização é licenciada sob este nome e este é seu nome legal completo.
-
+***
+# Região
