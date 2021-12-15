@@ -1,5 +1,5 @@
 # Sociedades
-As sociedades são grupos de membros do IEEE que se matem tecnicamente atualizados e conectados. Realizam atividades em conjunto, fazendo networking com colegas locais e estrangeiros e colaboram em pesquisas e projetos com os principais especialistas - ao mesmo tempo em que aproveitam as oportunidades especializadas. Além disso, organizam eventos, palestras e cursos relacionados ao tema. Hoje existem 19 sociedades, são elas: 
+As sociedades são grupos de membros do IEEE que se matem tecnicamente atualizados e conectados. Realizam atividades em conjunto, fazendo networking com colegas locais e estrangeiros e colaboram em pesquisas e projetos com os principais especialistas - ao mesmo tempo em que aproveitam as oportunidades especializadas. Além disso, organizam eventos, palestras e cursos relacionados ao tema. Hoje existem 39 sociedades, são elas: 
 
 | Sigla                            | Descrição                                |
 | -------------------------------- | ---------------------------------------- |
